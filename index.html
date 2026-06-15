@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>¿Qué llevar al Camino de Santiago? · La lista definitiva · Santiago Ways</title>
+<meta name="description" content="La lista definitiva de equipaje para el Camino de Santiago: maleta, mochila del día, calzado, botiquín, documentación y lo que NO llevar. Marca tu progreso y prepárate sin olvidos." />
+<meta property="og:title" content="¿Qué llevar al Camino de Santiago? · La lista definitiva" />
+<meta property="og:description" content="Maleta, mochila del día, calzado, pies, documentación y lo que NO llevar. Una checklist para preparar tu Camino sin olvidos. 🐚" />
+<link rel="icon" type="image/png" href="assets/isotipo-shell.png" />
+<link rel="stylesheet" href="colors_and_type.css" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 132px; }
+  html, body { margin: 0; }
+  body {
+    font-family: var(--font-sans);
+    color: var(--fg-1);
+    background: var(--sw-cream);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  ::selection { background: var(--sw-lime); color: var(--sw-forest); }
+
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+  /* ============ TOP BAR ============ */
+  .topbar {
+    position: sticky; top: 0; z-index: 60;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: saturate(1.2) blur(10px);
+    border-bottom: 1px solid var(--border-1);
+  }
+  .topbar-inner {
+    max-width: 1080px; margin: 0 auto; padding: 12px 24px;
+    display: flex; align-items: center; gap: 16px;
+  }
+  .topbar img { height: 30px; width: auto; }
+  .topbar .spacer { flex: 1; }
+  .btn-share {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--sw-green); color: #fff;
+    border: none; cursor: pointer;
+    padding: 9px 16px; border-radius: var(--radius-pill);
+    font-family: inherit; font-size: 13.5px; font-weight: 800; letter-spacing: .01em;
+    transition: background var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+  }
+  .btn-share:hover { background: var(--sw-green-dark); }
+  .btn-share:active { transform: scale(.97); }
+  .btn-share svg { width: 16px; height: 16px; stroke-width: 2.2; }
+  .btn-pdf {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: #fff; color: var(--sw-green-dark);
+    border: 1.5px solid var(--sw-green); cursor: pointer;
+    padding: 8px 15px; border-radius: var(--radius-pill);
+    font-family: inherit; font-size: 13.5px; font-weight: 800; letter-spacing: .01em;
+    transition: background var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+  }
+  .btn-pdf:hover { background: var(--sw-green-50); }
+  .btn-pdf:active { transform: scale(.97); }
+  .btn-pdf svg { width: 16px; height: 16px; stroke-width: 2.2; }
+  .topbar-actions { display: flex; align-items: center; gap: 10px; }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative; isolation: isolate; overflow: hidden;
+    color: #fff; padding: 76px 0 92px;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: -2;
+    background: url('assets/hero-catedral.jpg') center 36% / cover no-repeat;
+  }
+  .hero-ov {
+    position: absolute; inset: 0; z-index: -1;
+    background:
+      linear-gradient(120deg, rgba(14,44,31,0.94) 0%, rgba(14,44,31,0.70) 46%, rgba(14,44,31,0.34) 100%),
+      linear-gradient(180deg, rgba(8,27,19,0.10) 0%, rgba(8,27,19,0.55) 100%);
+  }
+  .eyebrow-pill {
+    display: inline-flex; align-items: center; gap: 9px;
+    background: rgba(176,248,8,0.16);
+    border: 1px solid rgba(176,248,8,0.55);
+    color: #DCF58A;
+    padding: 7px 15px; border-radius: var(--radius-pill);
+    font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+  .eyebrow-pill .dot { width: 7px; height: 7px; border-radius: 999px; background: var(--sw-lime); box-shadow: 0 0 0 4px rgba(176,248,8,.22); }
+  .hero h1 {
+    font-size: clamp(2.6rem, 7vw, 5rem);
+    line-height: .98; font-weight: 900; letter-spacing: -.025em;
+    color: #fff; margin: 0 0 22px; max-width: 14ch;
+    text-shadow: 0 4px 28px rgba(0,0,0,.45);
+  }
+  .brush { position: relative; display: inline-block; isolation: isolate; padding: 0 .12em; white-space: nowrap; }
+  .brush::before {
+    content: ""; position: absolute; z-index: -1;
+    inset: 14% -.18em 16% -.18em;
+    background: var(--sw-green);
+    transform: rotate(-1.4deg);
+    clip-path: polygon(0% 14%, 2% 0%, 98% 6%, 100% 20%, 99% 86%, 97% 100%, 3% 94%, 0% 84%);
+  }
+  .brush span { color: #fff; text-shadow: 0 2px 14px rgba(14,44,31,.45); }
+  .hero-lead {
+    font-size: clamp(1.05rem, 2.2vw, 1.32rem); line-height: 1.55;
+    color: rgba(255,255,255,.94); max-width: 56ch; margin: 0 0 30px;
+    text-shadow: 0 1px 10px rgba(0,0,0,.4); text-wrap: pretty;
+  }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 14px 30px; margin-bottom: 34px; }
+  .hero-meta .m { display: flex; flex-direction: column; gap: 2px; }
+  .hero-meta .m b { font-size: 1.7rem; font-weight: 900; letter-spacing: -.02em; line-height: 1; }
+  .hero-meta .m b small { font-size: 1rem; color: var(--sw-lime); font-weight: 800; margin-left: 3px; }
+  .hero-meta .m span { font-size: 12.5px; color: rgba(255,255,255,.72); }
+  .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.26);
+    backdrop-filter: blur(4px);
+    color: #fff; text-decoration: none;
+    padding: 8px 14px; border-radius: var(--radius-pill);
+    font-size: 13px; font-weight: 700;
+    transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+  }
+  .chip:hover { background: rgba(255,255,255,.22); border-color: rgba(255,255,255,.5); color: #fff; }
+  .chip svg { width: 15px; height: 15px; stroke-width: 2; opacity: .9; }
+
+  /* ============ PROGRESS BAR (sticky) ============ */
+  .progress-bar {
+    position: sticky; top: 55px; z-index: 50;
+    background: #fff; border-bottom: 1px solid var(--border-1);
+    box-shadow: var(--shadow-1);
+  }
+  .progress-inner {
+    max-width: 1080px; margin: 0 auto; padding: 12px 24px;
+    display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  }
+  .progress-track-wrap { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 14px; }
+  .progress-count { font-size: 14px; font-weight: 800; color: var(--sw-forest); white-space: nowrap; }
+  .progress-count b { color: var(--sw-green); }
+  .progress-track { flex: 1; height: 9px; border-radius: 999px; background: var(--sw-green-50); overflow: hidden; }
+  .progress-fill { height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, var(--sw-green) 0%, var(--sw-green-dark) 100%); transition: width var(--dur-base) var(--ease-out); }
+  .seg { display: inline-flex; background: var(--sw-green-50); border-radius: var(--radius-pill); padding: 3px; gap: 2px; }
+  .seg button {
+    border: none; background: transparent; cursor: pointer;
+    font-family: inherit; font-size: 12.5px; font-weight: 800; letter-spacing: .02em;
+    color: var(--sw-green-700); padding: 7px 14px; border-radius: var(--radius-pill);
+    transition: background var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+  }
+  .seg button[aria-pressed="true"] { background: var(--sw-green); color: #fff; box-shadow: var(--shadow-1); }
+  .btn-reset {
+    border: 1px solid var(--border-2); background: #fff; cursor: pointer;
+    font-family: inherit; font-size: 12.5px; font-weight: 700; color: var(--fg-3);
+    padding: 7px 13px; border-radius: var(--radius-pill);
+    display: inline-flex; align-items: center; gap: 7px;
+    transition: color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+  }
+  .btn-reset:hover { color: var(--sw-error); border-color: var(--sw-error); }
+  .btn-reset svg { width: 14px; height: 14px; stroke-width: 2; }
+
+  /* ============ CONTENT ============ */
+  .intro { padding: 56px 0 8px; }
+  .intro .kicker { font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--sw-green); margin-bottom: 12px; }
+  .intro h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin: 0 0 18px; color: var(--sw-forest); }
+  .intro p { font-size: 1.08rem; line-height: 1.65; color: var(--fg-2); max-width: 64ch; margin: 0 0 14px; }
+
+  .note-card {
+    display: flex; gap: 16px; align-items: flex-start;
+    background: var(--sw-green-50); border: 1px solid var(--sw-green-100);
+    border-radius: var(--radius-lg); padding: 20px 22px; margin: 26px 0 0;
+  }
+  .note-card .ic { flex-shrink: 0; width: 42px; height: 42px; border-radius: 12px; background: var(--sw-green); display: grid; place-items: center; }
+  .note-card .ic svg { width: 22px; height: 22px; stroke: #fff; stroke-width: 2; }
+  .note-card h4 { margin: 0 0 4px; font-size: 1.05rem; color: var(--sw-forest); font-weight: 800; }
+  .note-card p { margin: 0; font-size: .96rem; line-height: 1.55; color: var(--sw-forest-soft); }
+
+  .cats { padding: 40px 0 16px; display: flex; flex-direction: column; gap: 22px; }
+  .cat {
+    background: #fff; border: 1px solid var(--border-1);
+    border-radius: var(--radius-lg); box-shadow: var(--shadow-2);
+    overflow: hidden; scroll-margin-top: 132px;
+  }
+  .cat-head {
+    display: flex; align-items: center; gap: 16px;
+    padding: 22px 26px; border-bottom: 1px solid var(--border-1);
+  }
+  .cat-ic { flex-shrink: 0; width: 52px; height: 52px; border-radius: 14px; background: var(--sw-green-50); display: grid; place-items: center; }
+  .cat-ic svg { width: 27px; height: 27px; stroke: var(--sw-green-dark); stroke-width: 1.9; fill: none; }
+  .cat-titles { flex: 1; min-width: 0; }
+  .cat-titles h3 { margin: 0; font-size: 1.3rem; font-weight: 800; color: var(--sw-forest); letter-spacing: -.01em; }
+  .cat-titles p { margin: 3px 0 0; font-size: .9rem; color: var(--fg-3); }
+  .cat-progress { flex-shrink: 0; display: flex; align-items: center; gap: 10px; }
+  .cat-progress .ring { font-size: 13px; font-weight: 800; color: var(--sw-green); background: var(--sw-green-50); padding: 6px 12px; border-radius: var(--radius-pill); white-space: nowrap; }
+  .cat-progress .ring.done { background: var(--sw-green); color: #fff; }
+
+  ul.items { list-style: none; margin: 0; padding: 8px 0; }
+  li.item {
+    display: flex; align-items: flex-start; gap: 14px;
+    padding: 12px 26px; cursor: pointer;
+    transition: background var(--dur-fast) var(--ease-out);
+  }
+  li.item:hover { background: var(--bg-2); }
+  li.item .box {
+    flex-shrink: 0; width: 24px; height: 24px; margin-top: 1px;
+    border: 2px solid var(--border-2); border-radius: var(--radius-sm);
+    display: grid; place-items: center;
+    transition: background var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out);
+  }
+  li.item .box svg { width: 15px; height: 15px; stroke: #fff; stroke-width: 3.2; opacity: 0; transition: opacity var(--dur-fast) var(--ease-out); }
+  li.item[aria-checked="true"] .box { background: var(--sw-green); border-color: var(--sw-green); }
+  li.item[aria-checked="true"] .box svg { opacity: 1; }
+  .item-text { flex: 1; min-width: 0; }
+  .item-text .t { font-size: 1rem; font-weight: 600; color: var(--sw-forest); line-height: 1.4; transition: color var(--dur-fast) var(--ease-out); }
+  .item-text .n { font-size: .85rem; color: var(--fg-3); line-height: 1.45; margin-top: 2px; }
+  li.item[aria-checked="true"] .item-text .t { color: var(--fg-3); text-decoration: line-through; text-decoration-color: var(--sw-green-300); }
+  .tag-ess {
+    flex-shrink: 0; margin-top: 2px;
+    font-size: 10.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
+    color: var(--sw-green-700); background: var(--sw-green-50);
+    padding: 3px 9px; border-radius: var(--radius-pill);
+  }
+  body[data-filter="ess"] li.item[data-ess="0"] { display: none; }
+
+  /* ============ NO LLEVAR ============ */
+  .nollevar { background: var(--sw-forest); color: #fff; padding: 64px 0; margin-top: 56px; }
+  .nollevar .kicker { color: var(--sw-lime); font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 12px; }
+  .nollevar h2 { color: #fff; font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin: 0 0 10px; }
+  .nollevar > .wrap > p { color: rgba(255,255,255,.78); font-size: 1.05rem; max-width: 60ch; margin: 0 0 32px; }
+  .no-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(248px, 1fr)); gap: 14px; }
+  .no-item {
+    display: flex; align-items: flex-start; gap: 13px;
+    background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12);
+    border-radius: var(--radius-md); padding: 16px 18px;
+  }
+  .no-item .x { flex-shrink: 0; width: 26px; height: 26px; border-radius: 999px; background: rgba(194,65,12,.18); display: grid; place-items: center; }
+  .no-item .x svg { width: 15px; height: 15px; stroke: #F4A57E; stroke-width: 2.6; }
+  .no-item .nt { font-weight: 700; font-size: .98rem; color: #fff; line-height: 1.35; }
+  .no-item .nn { font-size: .85rem; color: rgba(255,255,255,.6); margin-top: 3px; line-height: 1.4; }
+
+  /* ============ CTA ============ */
+  .cta { background: var(--sw-green); color: #fff; padding: 72px 0; text-align: center; }
+  .cta .shell { width: 56px; height: 56px; margin: 0 auto 22px; }
+  .cta h2 { color: #fff; font-size: clamp(1.9rem, 4vw, 2.9rem); margin: 0 0 16px; max-width: 18ch; margin-inline: auto; }
+  .cta p { color: rgba(255,255,255,.92); font-size: 1.12rem; line-height: 1.6; max-width: 54ch; margin: 0 auto 32px; }
+  .cta-btn {
+    display: inline-flex; align-items: center; gap: 11px;
+    background: var(--sw-lime); color: var(--sw-forest);
+    text-decoration: none; padding: 17px 32px; border-radius: var(--radius-pill);
+    font-size: 1.02rem; font-weight: 800; letter-spacing: .01em;
+    box-shadow: 0 14px 30px rgba(176,248,8,.32);
+    transition: background var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+  }
+  .cta-btn:hover { background: var(--sw-lime-deep); color: var(--sw-forest); transform: translateY(-1px); }
+  .cta-btn:active { transform: scale(.98); }
+
+  /* ============ FOOTER ============ */
+  footer.foot { background: var(--sw-forest-deep); color: rgba(255,255,255,.7); }
+  .foot-inner { max-width: 1080px; margin: 0 auto; padding: 36px 24px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+  .foot-inner img { height: 30px; width: auto; opacity: .95; }
+  .foot-inner .made { font-size: 13px; }
+  .foot-inner .made b { color: #fff; font-weight: 700; }
+
+  /* ============ TOAST ============ */
+  .toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(20px);
+    background: var(--sw-forest); color: #fff; padding: 13px 22px; border-radius: var(--radius-pill);
+    font-size: 14px; font-weight: 700; box-shadow: var(--shadow-3);
+    opacity: 0; pointer-events: none; transition: opacity var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out);
+    z-index: 100; display: inline-flex; align-items: center; gap: 9px;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .toast svg { width: 16px; height: 16px; stroke: var(--sw-lime); stroke-width: 2.4; }
+
+  .print-foot { display: none; }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 860px) {
+    .hero h1 { font-size: clamp(2.4rem, 8.5vw, 4rem); }
+  }
+  @media (max-width: 640px) {
+    .topbar-inner { padding: 10px 16px; gap: 10px; }
+    .topbar img { height: 24px; }
+    .topbar-actions { gap: 8px; }
+    .btn-share span.lbl, .btn-pdf span.lbl { display: none; }
+    .btn-share, .btn-pdf { padding: 9px 12px; }
+    .wrap { padding: 0 18px; }
+    .hero { padding: 44px 0 56px; }
+    .hero h1 { font-size: clamp(2.05rem, 9.5vw, 3rem); line-height: 1.02; }
+    .hero-lead { font-size: 1.02rem; }
+    .hero-meta { gap: 14px 22px; }
+    .hero-meta .m b { font-size: 1.45rem; }
+    .progress-bar { top: 47px; }
+    .progress-inner { padding: 10px 16px; gap: 11px; }
+    .progress-track-wrap { order: 3; flex-basis: 100%; }
+    .seg { flex: 1; }
+    .seg button { flex: 1; }
+    .btn-reset { margin-left: auto; }
+    .intro { padding: 40px 0 4px; }
+    .cat-head { padding: 16px; gap: 12px; }
+    .cat-ic { width: 44px; height: 44px; }
+    .cat-ic svg { width: 23px; height: 23px; }
+    .cat-titles h3 { font-size: 1.14rem; }
+    .cat-titles p { display: none; }
+    li.item { padding: 13px 16px; gap: 12px; }
+    .item-text .t { font-size: .97rem; }
+    .tag-ess { font-size: 9.5px; padding: 3px 7px; }
+    .nollevar { padding: 48px 0; }
+    .foot-inner { justify-content: center; text-align: center; }
+  }
+  @media print {
+    @page { margin: 13mm; }
+    * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    .topbar, .progress-bar, .btn-share, .btn-pdf, .btn-reset, .seg, .toast, .cta, footer.foot { display: none !important; }
+    html { scroll-padding-top: 0; }
+    body { background: #fff; }
+
+    /* Hero -> cabecera limpia para papel */
+    .hero { padding: 4px 0 16px; min-height: 0; border-bottom: 3px solid var(--sw-green); margin-bottom: 10px; }
+    .hero-bg, .hero-ov { display: none !important; }
+    .hero .wrap { padding: 0; }
+    .hero h1 { color: var(--sw-forest); text-shadow: none; font-size: 2.3rem; margin-bottom: 14px; }
+    .brush span { color: #fff; text-shadow: none; }
+    .hero-lead { color: var(--fg-2); text-shadow: none; font-size: 1rem; }
+    .hero-meta { margin-bottom: 0; gap: 10px 26px; }
+    .hero-meta .m b { color: var(--sw-forest); font-size: 1.4rem; }
+    .hero-meta .m span { color: var(--fg-3); }
+    .eyebrow-pill { background: var(--sw-green-50); border-color: var(--sw-green); color: var(--sw-green-dark); margin-bottom: 16px; }
+
+    /* En PDF se incluye TODO, ignorando el filtro */
+    body[data-filter="ess"] li.item[data-ess="0"] { display: flex !important; }
+
+    /* Evitar cortes feos */
+    .cat { box-shadow: none; border-color: var(--border-2); }
+    .cat-head { break-after: avoid; }
+    li.item, .no-item, .note-card, .intro h2 { break-inside: avoid; }
+    .nollevar { margin-top: 28px; padding: 28px 0; }
+
+    .print-foot {
+      display: block !important; text-align: center;
+      margin-top: 22px; padding-top: 16px;
+      border-top: 1px solid var(--border-2);
+      font-size: 11px; color: var(--fg-3); letter-spacing: .04em;
+    }
+  }
+</style>
+</head>
+<body data-filter="all">
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <img src="assets/logo-horizontal.jpg" alt="Santiago Ways" />
+    <div class="spacer"></div>
+    <div class="topbar-actions">
+      <button class="btn-pdf" id="pdfBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+        <span class="lbl">Descargar PDF</span>
+      </button>
+      <button class="btn-share" id="shareBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.5" x2="15.4" y2="6.5"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/></svg>
+        <span class="lbl">Compartir</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero" data-screen-label="Hero · ¿Qué llevar al Camino?">
+  <div class="hero-bg"></div>
+  <div class="hero-ov"></div>
+  <div class="wrap">
+    <div class="eyebrow-pill"><span class="dot"></span>La lista definitiva 🐚</div>
+    <h1>¿<span class="brush"><span>Qué llevar</span></span> al Camino de Santiago?</h1>
+    <p class="hero-lead">Todo lo que necesitas para tu maleta y tu mochila del día a día — sin olvidos y sin cargar de más. Marca cada cosa según la preparas: tu progreso se guarda solo.</p>
+    <div class="hero-meta">
+      <div class="m"><b id="metaTotal">0</b><span>items en la lista</span></div>
+      <div class="m"><b>10<small>%</small></b><span>máx. de tu peso en la mochila</span></div>
+      <div class="m"><b id="metaCats">8</b><span>categorías de equipaje</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- PROGRESS BAR -->
+<div class="progress-bar">
+  <div class="progress-inner">
+    <div class="seg" role="group" aria-label="Filtrar lista">
+      <button type="button" data-filter="all" aria-pressed="true">Lista completa</button>
+      <button type="button" data-filter="ess" aria-pressed="false">Solo esencial</button>
+    </div>
+    <div class="progress-track-wrap">
+      <span class="progress-count"><b id="pCount">0</b> / <span id="pTotal">0</span> preparado</span>
+      <div class="progress-track"><div class="progress-fill" id="pFill"></div></div>
+    </div>
+    <button class="btn-reset" id="resetBtn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      Reiniciar
+    </button>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="wrap">
+    <div class="kicker">Antes de hacer la maleta</div>
+    <h2>Camina ligero. De tu equipaje nos ocupamos nosotros.</h2>
+    <p>En Santiago Ways transportamos tu maleta de hotel a hotel cada día, así que no tienes que cargar con todo a la espalda. La clave está en separar bien <b>dos bolsas</b>: la maleta grande que viaja por ti, y una mochila de día ligera con lo imprescindible para caminar.</p>
+    <div class="note-card">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <div>
+        <h4>La regla de oro del peso</h4>
+        <p>Tu mochila de día no debería superar el <b>10% de tu peso corporal</b>. Si pesas 70 kg, apunta a no más de 7 kg a la espalda. Lo demás, a la maleta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<main class="cats wrap" id="cats"></main>
+
+<!-- NO LLEVAR -->
+<section class="nollevar" id="cat-no" data-screen-label="Lo que NO llevar">
+  <div class="wrap">
+    <div class="kicker">Aligera la carga</div>
+    <h2>Lo que NO necesitas llevar</h2>
+    <p>Errores típicos del primer Camino. Dejar esto en casa te ahorra peso, espacio y más de un dolor de espalda.</p>
+    <div class="no-grid" id="noGrid"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" data-screen-label="CTA Santiago Ways">
+  <div class="wrap">
+    <img class="shell" src="assets/logo-white.png" alt="Santiago Ways" style="height:48px;width:auto;margin:0 auto 22px;" />
+    <h2>¿Ya tienes lista la mochila?</h2>
+    <p>Nosotros nos ocupamos del resto: hoteles con baño privado, tu equipaje transportado cada etapa y asistencia 24 h. Tú solo camina.</p>
+    <a class="cta-btn" href="https://www.santiagoways.com" target="_blank" rel="noopener">Descubre tu Camino</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="foot-inner">
+    <img src="assets/logo-white.png" alt="Santiago Ways" />
+    <span class="made">© 2026 Santiago Ways · <b>Buen Camino.</b></span>
+  </div>
+</footer>
+
+<div class="print-foot">Santiago Ways · santiagoways.com · La lista definitiva del Camino · Buen Camino 🐚</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6 9 17l-5-5"/></svg><span id="toastMsg">Enlace copiado</span></div>
+
+<script>
+/* ===================== ICONOS (line / Lucide-style) ===================== */
+const ICONS = {
+  suitcase: '<path d="M5 8h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z"/><path d="M8 8V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3"/><path d="M9 12v6M15 12v6"/>',
+  backpack: '<path d="M6 9a6 6 0 0 1 12 0v9a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9Z"/><path d="M9 9a3 3 0 0 1 6 0"/><path d="M8 14h8v4H8z"/>',
+  footprints: '<path d="M4 16c0-2 .5-3 .5-5a2.5 2.5 0 0 1 5 0c0 2-.5 3-.5 5a2 2 0 0 1-4 0Z"/><path d="M14.5 21a2 2 0 0 1-4 0c0-2 .5-3 .5-5a2.5 2.5 0 0 1 5 0c0 2-1.5 3-1.5 5Z"/><path d="M5 8.5C5 7 5.5 6 7 6"/><path d="M16 13.5c0-1.5.5-2.5 2-2.5"/>',
+  health: '<path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6l-8-4Z"/><path d="M12 8v6M9 11h6"/>',
+  doc: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h4"/>',
+  droplet: '<path d="M12 2.5S5 9.5 5 14.5a7 7 0 0 0 14 0C19 9.5 12 2.5 12 2.5Z"/><path d="M9 15a3 3 0 0 0 3 3"/>',
+  phone: '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',
+  bed: '<path d="M2 17v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4"/><path d="M2 17h20"/><path d="M2 20v-3M22 20v-3"/><path d="M6 11V8a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v3"/>',
+  shell: '<path d="M12 21c-1 0-9-5-9-12a4 4 0 0 1 8 0 4 4 0 0 1 8 0c0 7-7 12-7 12Z" transform="scale(1)"/>',
+};
+
+/* ===================== DATOS ===================== */
+const DATA = [
+  {
+    id: "maleta", icon: "suitcase", title: "Maleta grande",
+    sub: "La que transportamos entre etapas",
+    items: [
+      ["Ropa de recambio para varios días", "Camisetas técnicas que sequen rápido", 1],
+      ["Ropa interior y calcetines (varios pares)", "", 1],
+      ["Chubasquero o impermeable", "El tiempo gallego cambia rápido", 1],
+      ["Ropa de abrigo ligera", "Forro polar o plumas fino según estación", 1],
+      ["Zapatillas cómodas para después de caminar", "Descansar los pies al llegar al hotel", 1],
+      ["Pantalón largo / segundo pantalón", "", 0],
+      ["Ropa para la cena y el tiempo libre", "", 0],
+      ["Toalla de secado rápido", "", 0],
+      ["Sandalias o chanclas", "Ducha y descanso", 0],
+      ["Pijama", "", 0],
+      ["Bolsa para la ropa sucia", "", 0],
+      ["Candado pequeño", "", 0],
+    ],
+  },
+  {
+    id: "mochila", icon: "backpack", title: "Mochila del día a día",
+    sub: "Lo que llevas contigo mientras caminas",
+    items: [
+      ["Mochila de 20–30 L con cinturón lumbar", "El cinturón descarga el peso de los hombros", 1],
+      ["Agua: 1,5–2 L (botella o bolsa de hidratación)", "", 1],
+      ["Snacks energéticos", "Frutos secos, fruta, barritas", 1],
+      ["Documentación y credencial", "Siempre encima, nunca en la maleta", 1],
+      ["Móvil + batería externa", "", 1],
+      ["Chubasquero ligero", "", 1],
+      ["Gorra o sombrero", "", 1],
+      ["Gafas de sol", "", 1],
+      ["Crema solar", "Aunque esté nublado", 1],
+      ["Algo de efectivo", "Para cafés, sellos y pueblos pequeños", 1],
+      ["Bastones de trekking plegables", "Ayudan mucho en bajadas", 0],
+      ["Funda impermeable para la mochila", "", 0],
+      ["Buff o pañuelo", "", 0],
+    ],
+  },
+  {
+    id: "calzado", icon: "footprints", title: "Calzado y ropa técnica",
+    sub: "Lo que marca la diferencia caminando",
+    items: [
+      ["Botas o zapatillas de trekking ya domadas", "Nunca estrenes calzado en el Camino", 1],
+      ["Calcetines técnicos anti-ampollas (3–4 pares)", "Sin costuras, que evacúen el sudor", 1],
+      ["Camisetas técnicas transpirables", "Evita el algodón: tarda en secar", 1],
+      ["Pantalón de trekking ligero", "", 1],
+      ["Capa térmica fina", "Para mañanas frescas y altura", 0],
+      ["Ropa interior técnica", "", 0],
+    ],
+  },
+  {
+    id: "pies", icon: "health", title: "Botiquín y cuidado de pies",
+    sub: "Tu mejor seguro contra las ampollas",
+    items: [
+      ["Apósitos para ampollas", "Tipo Compeed — imprescindibles", 1],
+      ["Vaselina o crema anti-rozaduras", "Prevenir es mejor que curar", 1],
+      ["Tu medicación habitual", "Con su receta correspondiente", 1],
+      ["Analgésico / antiinflamatorio", "Ibuprofeno o paracetamol", 1],
+      ["Tiritas y esparadrapo", "", 1],
+      ["Antiséptico y gasas", "", 0],
+      ["Aguja, hilo y tijeras pequeñas", "Para drenar ampollas con cuidado", 0],
+      ["Crema antiinflamatoria muscular", "", 0],
+      ["Repelente de insectos", "", 0],
+    ],
+  },
+  {
+    id: "docs", icon: "doc", title: "Documentación",
+    sub: "Sin esto no hay Compostela",
+    items: [
+      ["Credencial del peregrino", "Para sellar cada etapa y obtener la Compostela", 1],
+      ["DNI o pasaporte", "", 1],
+      ["Tarjeta sanitaria o seguro de viaje", "", 1],
+      ["Tarjeta de crédito + efectivo", "", 1],
+      ["Teléfono de asistencia 24 h de Santiago Ways", "Guárdalo en contactos", 1],
+      ["Tu itinerario y reservas", "Los tienes en la app de Santiago Ways", 0],
+    ],
+  },
+  {
+    id: "aseo", icon: "droplet", title: "Aseo e higiene",
+    sub: "Formato viaje: poco peso, poco volumen",
+    items: [
+      ["Cepillo y pasta de dientes", "", 1],
+      ["Protección labial con SPF", "", 1],
+      ["Gel y champú (formato viaje)", "", 0],
+      ["Desodorante", "", 0],
+      ["Toallitas húmedas", "", 0],
+      ["Peine o cepillo", "", 0],
+    ],
+  },
+  {
+    id: "tech", icon: "phone", title: "Tecnología",
+    sub: "Lo justo para no ir cargado",
+    items: [
+      ["Móvil con la app de navegación de Santiago Ways", "Mapas y localización sin conexión", 1],
+      ["Cargador y cable", "", 1],
+      ["Batería externa (power bank)", "Cargar mientras caminas", 1],
+      ["Adaptador de enchufe", "Solo si vienes de fuera de la UE", 0],
+      ["Auriculares", "", 0],
+      ["Cámara", "El móvil suele bastar", 0],
+    ],
+  },
+  {
+    id: "albergue", icon: "bed", title: "¿Duermes en albergues?",
+    sub: "Equipo extra para quien no se aloja en hotel",
+    items: [
+      ["Saco de dormir ligero o saco sábana", "En el albergue no hay ropa de cama — es imprescindible", 1],
+      ["Tapones para los oídos", "Dormitorios compartidos: ronquidos garantizados", 1],
+      ["Antifaz para dormir", "Las luces se encienden muy temprano", 1],
+      ["Chanclas para la ducha", "Higiene en baños compartidos", 1],
+      ["Toalla de microfibra", "Ligera y de secado rápido", 1],
+      ["Candado pequeño para la taquilla", "", 1],
+      ["Linterna o frontal", "Moverte de noche sin molestar a los demás", 0],
+      ["Bolsa de tela para la ropa", "Separar lo limpio de lo sucio", 0],
+      ["Pinzas o cuerda fina para tender", "Lavas a mano y secas por la noche", 0],
+      ["Jabón neutro multiusos", "Sirve para el cuerpo y para lavar la ropa", 0],
+    ],
+  },
+];
+
+const NO_LLEVAR = [
+  ["Saco de dormir (si vas a hotel)", "Con Santiago Ways tienes cama hecha y baño privado. ¿Vas de albergues? Entonces sí — mira su categoría"],
+  ["Demasiada ropa “por si acaso”", "Lavas cada pocos días — repite y aligera"],
+  ["Secador, plancha o aparatos voluminosos", "Los hoteles ya tienen lo básico"],
+  ["Calzado nuevo sin domar", "El origen número uno de las ampollas"],
+  ["Toalla grande de algodón", "Pesa y no se seca; usa una de microfibra"],
+  ["Objetos de valor innecesarios", "Joyas, electrónica de más… déjalos en casa"],
+];
+
+/* ===================== ESTADO ===================== */
+const LS_CHECK = "sw_camino_packing_v1";
+const LS_FILTER = "sw_camino_filter_v1";
+let checked = {};
+try { checked = JSON.parse(localStorage.getItem(LS_CHECK)) || {}; } catch (e) { checked = {}; }
+
+function svg(paths, extra) {
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"' + (extra||'') + '>' + paths + '</svg>';
+}
+function itemId(catId, i) { return catId + "-" + i; }
+
+/* ===================== RENDER ===================== */
+let TOTAL = 0;
+const catsEl = document.getElementById("cats");
+
+DATA.forEach(cat => {
+  TOTAL += cat.items.length;
+
+  // section
+  const sec = document.createElement("section");
+  sec.className = "cat";
+  sec.id = "cat-" + cat.id;
+  sec.setAttribute("data-screen-label", cat.title);
+
+  const head = document.createElement("div");
+  head.className = "cat-head";
+  head.innerHTML =
+    '<div class="cat-ic">' + svg(ICONS[cat.icon]) + '</div>' +
+    '<div class="cat-titles"><h3>' + cat.title + '</h3><p>' + cat.sub + '</p></div>' +
+    '<div class="cat-progress"><span class="ring" data-ring="' + cat.id + '">0/' + cat.items.length + '</span></div>';
+  sec.appendChild(head);
+
+  const ul = document.createElement("ul");
+  ul.className = "items";
+  cat.items.forEach((it, i) => {
+    const id = itemId(cat.id, i);
+    const li = document.createElement("li");
+    li.className = "item";
+    li.setAttribute("role", "checkbox");
+    li.tabIndex = 0;
+    li.dataset.id = id;
+    li.dataset.cat = cat.id;
+    li.dataset.ess = it[2];
+    li.setAttribute("aria-checked", checked[id] ? "true" : "false");
+    li.innerHTML =
+      '<span class="box">' + svg('<path d="M20 6 9 17l-5-5"/>') + '</span>' +
+      '<span class="item-text"><span class="t">' + it[0] + '</span>' +
+        (it[1] ? '<span class="n">' + it[1] + '</span>' : '') + '</span>' +
+      (it[2] ? '<span class="tag-ess">Esencial</span>' : '');
+    ul.appendChild(li);
+  });
+  sec.appendChild(ul);
+  catsEl.appendChild(sec);
+});
+
+// NO llevar
+const noGrid = document.getElementById("noGrid");
+NO_LLEVAR.forEach(n => {
+  const d = document.createElement("div");
+  d.className = "no-item";
+  d.innerHTML = '<span class="x">' + svg('<path d="M18 6 6 18M6 6l12 12"/>') + '</span>' +
+    '<div><div class="nt">' + n[0] + '</div><div class="nn">' + n[1] + '</div></div>';
+  noGrid.appendChild(d);
+});
+
+document.getElementById("metaTotal").textContent = TOTAL;
+document.getElementById("metaCats").textContent = DATA.length;
+document.getElementById("pTotal").textContent = TOTAL;
+
+/* ===================== PROGRESO ===================== */
+function updateProgress() {
+  let done = 0;
+  DATA.forEach(cat => {
+    let c = 0;
+    cat.items.forEach((it, i) => { if (checked[itemId(cat.id, i)]) { c++; done++; } });
+    const ring = document.querySelector('[data-ring="' + cat.id + '"]');
+    if (ring) {
+      ring.textContent = c + "/" + cat.items.length;
+      ring.classList.toggle("done", c === cat.items.length && cat.items.length > 0);
+    }
+  });
+  document.getElementById("pCount").textContent = done;
+  document.getElementById("pFill").style.width = TOTAL ? (done / TOTAL * 100) + "%" : "0%";
+}
+updateProgress();
+
+/* ===================== INTERACCIÓN ===================== */
+function toggle(li) {
+  const id = li.dataset.id;
+  checked[id] = !checked[id];
+  li.setAttribute("aria-checked", checked[id] ? "true" : "false");
+  localStorage.setItem(LS_CHECK, JSON.stringify(checked));
+  updateProgress();
+}
+catsEl.addEventListener("click", e => {
+  const li = e.target.closest("li.item");
+  if (li) toggle(li);
+});
+catsEl.addEventListener("keydown", e => {
+  if ((e.key === " " || e.key === "Enter")) {
+    const li = e.target.closest("li.item");
+    if (li) { e.preventDefault(); toggle(li); }
+  }
+});
+
+/* ===================== DESCARGAR PDF ===================== */
+document.getElementById("pdfBtn").addEventListener("click", () => {
+  // El PDF incluye TODO: el @media print ignora el filtro activo.
+  window.print();
+});
+
+/* ===================== FILTRO ===================== */
+const segBtns = document.querySelectorAll(".seg button");
+function setFilter(f) {
+  document.body.dataset.filter = f;
+  segBtns.forEach(b => b.setAttribute("aria-pressed", b.dataset.filter === f ? "true" : "false"));
+  localStorage.setItem(LS_FILTER, f);
+}
+segBtns.forEach(b => b.addEventListener("click", () => setFilter(b.dataset.filter)));
+setFilter(localStorage.getItem(LS_FILTER) || "all");
+
+/* ===================== RESET ===================== */
+document.getElementById("resetBtn").addEventListener("click", () => {
+  checked = {};
+  localStorage.setItem(LS_CHECK, JSON.stringify(checked));
+  document.querySelectorAll("li.item").forEach(li => li.setAttribute("aria-checked", "false"));
+  updateProgress();
+  showToast("Lista reiniciada", "reset");
+});
+
+const toast = document.getElementById("toast");
+const toastMsg = document.getElementById("toastMsg");
+let toastT;
+function showToast(msg) {
+  toastMsg.textContent = msg;
+  toast.classList.add("show");
+  clearTimeout(toastT);
+  toastT = setTimeout(() => toast.classList.remove("show"), 2400);
+}
+document.getElementById("shareBtn").addEventListener("click", async () => {
+  const url = location.href;
+  const shareData = {
+    title: "¿Qué llevar al Camino de Santiago?",
+    text: "La lista definitiva de equipaje para el Camino 🐚",
+    url
+  };
+  if (navigator.share) {
+    try { await navigator.share(shareData); return; } catch (e) { /* cancelado */ }
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    showToast("Enlace copiado ¡compártelo!");
+  } catch (e) {
+    showToast("Copia el enlace de tu navegador");
+  }
+});
+</script>
+</body>
+</html>
